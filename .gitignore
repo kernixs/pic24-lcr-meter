@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+build/
+bringup/clock_bringup.X/dist/
+bringup/clock_bringup.X/nbproject/private/
+excitation/pwm_excitation.X/dist/
+excitation/pwm_excitation.X/nbproject/private/
+defmplabxtrace.log*
+
+
+adc_dc/adc_dc.X/dist/
+adc_dc/adc_dc.X/nbproject/private/
+
+acquisition/pwm_adc.X/dist/
+acquisition/pwm_adc.X/nbproject/private/
+
+# Consolidated LCR meter build products and local IDE state.
+lcrmeter2.X/dist/
+lcrmeter2.X/nbproject/private/
+lcrmeter2.X/.generated_files/
+
+# Build artifacts and host-local MPLAB settings.
+**/build/
+**/build-*/
+**/dist/
+**/nbproject/private/
+**/nbproject/Makefile-local-*.mk
+**/nbproject/Makefile-genesis.properties
+**/.generated_files/
+.DS_Store
+*.o
+*.o.d
+*.elf
+*.hex
+*.map
+*.log

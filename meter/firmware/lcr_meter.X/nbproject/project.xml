@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://www.netbeans.org/ns/project/1" xmlns:m="http://www.netbeans.org/ns/make-project/1">
+    <type>com.microchip.mplab.nbide.embedded.makeproject</type>
+    <configuration>
+        <m:data>
+            <m:name>lcr_meter.X</m:name>
+            <m:creation-uuid>71f3a2e5-e6e0-4a32-8284-5df7c800ecdb</m:creation-uuid>
+            <m:make-project-type>0</m:make-project-type>
+            <m:sourceEncoding>UTF-8</m:sourceEncoding>
+            <m:make-dep-projects/>
+            <m:sourceRootList/>
+            <m:confList>
+                <m:confElem>
+                    <m:name>default</m:name>
+                    <m:type>2</m:type>
+                </m:confElem>
+            </m:confList>
+            <sourceEncoding xmlns="http://www.netbeans.org/ns/make-project/1">UTF-8</sourceEncoding>
+            <make-dep-projects xmlns="http://www.netbeans.org/ns/make-project/1"/>
+            <sourceRootList xmlns="http://www.netbeans.org/ns/make-project/1"/>
+            <confList xmlns="http://www.netbeans.org/ns/make-project/1">
+                <confElem>
+                    <name>default</name>
+                    <type>2</type>
+                </confElem>
+            </confList>
+            <formatting xmlns="http://www.netbeans.org/ns/make-project/1">
+                <project-formatting-style>false</project-formatting-style>
+            </formatting>
+        </m:data>
+    </configuration>
+</project>
